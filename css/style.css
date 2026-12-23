@@ -72,11 +72,42 @@ body {
   border-bottom: 2px solid #7f22fe;
 }
 
-.nav .navbar-links ul li a:hover {
-  color: #7f22fe;
-  width: 10%;
-  border-bottom: 2px solid #7f22fe;
+
+.line-effect-1,
+.line-effect-2,
+.line-effect-3 {
+  opacity: 0;
+  width: 0;
+  position: absolute;
+  top: 30px;
 }
+
+.navbar-links a:hover+.line-effect-1 {
+  transition-property: width;
+  transition-duration: 1s;
+  width: 17%;
+}
+
+.navbar-links a:hover+.line-effect-2 {
+  transition-property: width;
+  transition-duration: 1s;
+  width: 22%;
+}
+
+.navbar-links a:hover+.line-effect-3 {
+  transition-property: width;
+  transition-duration: 1s;
+  width: 22%;
+}
+
+.navbar-links a:hover+.line-effect-1,
+.navbar-links a:hover+.line-effect-2,
+.navbar-links a:hover+.line-effect-3 {
+  opacity: 1;
+  border: 1px solid #7f22fe;
+  color: #7f22fe;
+}
+
 
 .color-purple {
   color: #7f22fe;
