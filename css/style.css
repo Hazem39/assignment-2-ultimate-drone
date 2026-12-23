@@ -85,19 +85,19 @@ body {
 .navbar-links a:hover+.line-effect-1 {
   transition-property: width;
   transition-duration: 1s;
-  width: 17%;
+  width: 7.5%;
 }
 
 .navbar-links a:hover+.line-effect-2 {
   transition-property: width;
   transition-duration: 1s;
-  width: 22%;
+  width: 9.5%;
 }
 
 .navbar-links a:hover+.line-effect-3 {
   transition-property: width;
   transition-duration: 1s;
-  width: 22%;
+  width: 9.5%;
 }
 
 .navbar-links a:hover+.line-effect-1,
